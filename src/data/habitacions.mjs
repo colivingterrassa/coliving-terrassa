@@ -180,7 +180,7 @@ export const HAB=[
   d:{ca:'Habitació doble de 12 m² amb bany compartit.',
      es:'Habitación doble de 12 m² con baño compartido.',
      en:'Double room of 12 m² with a shared bathroom.'}},
- {id:46,pis:13,codi:'REL-1',m2:9,bany:'compartit',tipus:'individual',preu:375,estat:'ocupada',des:null,
+ {id:46,pis:13,codi:'REL-1',m2:9,bany:'compartit',tipus:'individual',preu:400,estat:'ocupada',des:null,
   d:{ca:'Habitació individual de 9 m² amb bany compartit.',
      es:'Habitación individual de 9 m² con baño compartido.',
      en:'Single room of 9 m² with a shared bathroom.'}},
@@ -188,7 +188,7 @@ export const HAB=[
   d:{ca:'Habitació individual de 10 m² amb bany compartit. Llit de 105 cm.',
      es:'Habitación individual de 10 m² con baño compartido. Cama de 105 cm.',
      en:'Single room of 10 m² with a shared bathroom. 105 cm bed.'}},
- {id:48,pis:13,codi:'REL-3',m2:13,bany:'privat',tipus:'doble',preu:400,estat:'ocupada',des:null,
+ {id:48,pis:13,codi:'REL-3',m2:13,bany:'privat',tipus:'doble',preu:450,estat:'ocupada',des:null,
   d:{ca:'Habitació doble de 13 m² amb bany privat.',
      es:'Habitación doble de 13 m² con baño privado.',
      en:'Double room of 13 m² with a private bathroom.'}}
