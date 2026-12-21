@@ -64,7 +64,7 @@ export const HAB=[
   d:{ca:'Habitació doble de 15 m² amb bany compartit.',
      es:'Habitación doble de 15 m² con baño compartido.',
      en:'Double room of 15 m² with a shared bathroom.'}},
- {id:17,pis:4,codi:'CAT-3',m2:10,bany:'compartit',tipus:'individual',preu:400,estat:'ocupada',des:null,
+ {id:17,pis:4,codi:'CAT-3',m2:10,bany:'compartit',tipus:'individual',preu:400,estat:'lliure',des:null,
   d:{ca:'Habitació individual de 10 m² amb bany compartit. Llit de 110 cm.',
      es:'Habitación individual de 10 m² con baño compartido. Cama de 110 cm.',
      en:'Single room of 10 m² with a shared bathroom. 110 cm bed.'}},
